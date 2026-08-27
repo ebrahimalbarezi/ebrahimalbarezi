@@ -28,7 +28,7 @@
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
 </a>
 
-<a href="ibrahimalbarzi.netlify.app">
+<a href="https://ibrahimalbarzi.netlify.app/">
 <img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white">
 </a>
 
