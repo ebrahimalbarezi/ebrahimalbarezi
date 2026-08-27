@@ -24,11 +24,11 @@
 
 <p align="center">
 
-<a href="ضع_رابط_الواتساب_هنا">
+<a href="https://wa.me/967774936845">
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
 </a>
 
-<a href="ضع_رابط_موقعك_هنا">
+<a href="ibrahimalbarzi.netlify.app">
 <img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white">
 </a>
 
